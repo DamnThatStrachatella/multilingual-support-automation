@@ -1,0 +1,21 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "multilingual-support-demo"
+version = "0.1.0"
+description = "Offline synthetic support workflow with retrieval and human-approved operations"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+support-demo = "support_agent.demo:main"
+support-lab = "support_agent.dashboard:main"
+
+[tool.setuptools.packages.find]
+include = ["support_agent*"]
+
+[tool.setuptools.package-data]
+support_agent = ["*.jsonl", "*.tsv", "web/*.html", "web/*.css", "web/*.js"]
+

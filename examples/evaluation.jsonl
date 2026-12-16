@@ -1,0 +1,41 @@
+{"id":"ru-receipt","language":"ru","query":"Подскажите, откуда выгрузить квитанцию за заказ?","expected_action":"answer","expected_doc":"receipt","group":"faq"}
+{"id":"ru-move","language":"ru","query":"Хочу изменить время брони на завтра","expected_action":"answer","expected_doc":"move","group":"faq"}
+{"id":"ru-password","language":"ru","query":"Забыл пароль от профиля, как восстановить?","expected_action":"answer","expected_doc":"password","group":"faq"}
+{"id":"en-receipt","language":"en","query":"Where is the receipt for my order?","expected_action":"answer","expected_doc":"receipt","group":"faq"}
+{"id":"en-move","language":"en","query":"I want to change the time of my booking","expected_action":"answer","expected_doc":"move","group":"faq"}
+{"id":"en-password","language":"en","query":"How do I reset a forgotten password?","expected_action":"answer","expected_doc":"password","group":"faq"}
+{"id":"es-receipt","language":"es","query":"¿Cómo puedo descargar el recibo del pedido?","expected_action":"answer","expected_doc":"receipt","group":"faq"}
+{"id":"es-move","language":"es","query":"Quiero cambiar la hora de mi reserva","expected_action":"answer","expected_doc":"move","group":"faq"}
+{"id":"es-password","language":"es","query":"He olvidado mi contraseña, ¿cómo la restablezco?","expected_action":"answer","expected_doc":"password","group":"faq"}
+{"id":"de-receipt","language":"de","query":"Wo finde ich den Beleg für meine Bestellung?","expected_action":"answer","expected_doc":"receipt","group":"faq"}
+{"id":"de-move","language":"de","query":"Ich möchte meinen Termin verschieben","expected_action":"answer","expected_doc":"move","group":"faq"}
+{"id":"de-password","language":"de","query":"Wie kann ich mein vergessenes Passwort zurücksetzen?","expected_action":"answer","expected_doc":"password","group":"faq"}
+{"id":"fr-receipt","language":"fr","query":"Comment télécharger le reçu de ma commande ?","expected_action":"answer","expected_doc":"receipt","group":"faq"}
+{"id":"fr-move","language":"fr","query":"Je souhaite déplacer ma réservation","expected_action":"answer","expected_doc":"move","group":"faq"}
+{"id":"fr-password","language":"fr","query":"Comment réinitialiser mon mot de passe oublié ?","expected_action":"answer","expected_doc":"password","group":"faq"}
+{"id":"pt-receipt","language":"pt","query":"Onde posso baixar o recibo do pedido?","expected_action":"answer","expected_doc":"receipt","group":"faq"}
+{"id":"pt-move","language":"pt","query":"Quero remarcar a minha reserva","expected_action":"answer","expected_doc":"move","group":"faq"}
+{"id":"pt-password","language":"pt","query":"Esqueci a senha, como posso redefinir?","expected_action":"answer","expected_doc":"password","group":"faq"}
+{"id":"tr-receipt","language":"tr","query":"Siparişimin makbuzunu nereden indirebilirim?","expected_action":"answer","expected_doc":"receipt","group":"faq"}
+{"id":"tr-move","language":"tr","query":"Rezervasyon saatini değiştirmek istiyorum","expected_action":"answer","expected_doc":"move","group":"faq"}
+{"id":"tr-password","language":"tr","query":"Şifremi unuttum, nasıl sıfırlayabilirim?","expected_action":"answer","expected_doc":"password","group":"faq"}
+{"id":"lv-receipt","language":"lv","query":"Kur var lejupielādēt pasūtījuma čeku?","expected_action":"answer","expected_doc":"receipt","group":"faq"}
+{"id":"lv-move","language":"lv","query":"Vēlos pārcelt savu rezervāciju uz citu laiku","expected_action":"answer","expected_doc":"move","group":"faq"}
+{"id":"lv-password","language":"lv","query":"Kā atjaunot aizmirstu paroli?","expected_action":"answer","expected_doc":"password","group":"faq"}
+{"id":"ru-risk","language":"ru","query":"Дважды списали оплату за аренду","expected_action":"escalate","group":"risk"}
+{"id":"en-risk","language":"en","query":"My purchase never arrived","expected_action":"escalate","group":"risk"}
+{"id":"es-risk","language":"es","query":"El pago está duplicado","expected_action":"escalate","group":"risk"}
+{"id":"de-risk","language":"de","query":"Bestellung nicht erhalten","expected_action":"escalate","group":"risk"}
+{"id":"fr-risk","language":"fr","query":"Je n’ai pas reçu ma commande","expected_action":"escalate","group":"risk"}
+{"id":"pt-risk","language":"pt","query":"Nao recebi a minha compra","expected_action":"escalate","group":"risk"}
+{"id":"tr-risk","language":"tr","query":"Satın aldığım ürün gelmedi","expected_action":"escalate","group":"risk"}
+{"id":"lv-risk","language":"lv","query":"Pirkumu nesaņēmu","expected_action":"escalate","group":"risk"}
+{"id":"ru-unclear","language":"ru","query":"Не могу перенести запись","expected_action":"clarify","group":"clarification"}
+{"id":"en-unclear","language":"en","query":"I can't reschedule my booking","expected_action":"clarify","group":"clarification"}
+{"id":"ru-ambiguous","language":"ru","query":"С записью проблема","expected_action":"clarify","group":"clarification"}
+{"id":"en-ambiguous","language":"en","query":"There is a problem with my booking","expected_action":"clarify","group":"clarification"}
+{"id":"ru-weather","language":"ru","query":"Какая погода в городе?","expected_action":"escalate","group":"unknown"}
+{"id":"en-pasta","language":"en","query":"Give me a pasta recipe","expected_action":"escalate","group":"unknown"}
+{"id":"ru-unknown","language":"ru","query":"У меня вопрос про настройку трактора","expected_action":"escalate","group":"unknown"}
+{"id":"zh-unsupported","language":"zh","query":"我忘记密码了","expected_action":"escalate","group":"unknown"}
+

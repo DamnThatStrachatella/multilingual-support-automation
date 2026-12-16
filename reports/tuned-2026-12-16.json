@@ -1,0 +1,3236 @@
+{
+  "schema_version": 1,
+  "run_type": "offline",
+  "python": "3.12.10",
+  "corpus_sha256": "1a6276d6dd99bc75a81895197fd4a4c89c6b8ee4c3aa960cd8232a3850f9d30d",
+  "retrieval_resources_sha256": {
+    "multilingual.py": "9b9dd66d2955d7bf5ee4074492e67fe2fbd4f2cfb67297415b521acb04ecf7d2",
+    "hybrid.py": "f39c2459c0c226242c377e70a5942da149b99fca2240f5d74ef58e4088c58dff",
+    "locales.tsv": "aaff5dbcd6ad407492e3a2c16ced23374f08e621b913fe854399ee5c10a9e469",
+    "translations.tsv": "56a76a4b155a4be7d6ca97d59543bb0d50c94e05610c86dd454717a28b7f637d"
+  },
+  "selected_cases_sha256": "1ca1d1eff97e09a95cb200bb156e476fe3e2a56c052bc0630f73d3c4e879e550",
+  "model": null,
+  "limitations": [
+    "Author-written synthetic cases, not a held-out production benchmark.",
+    "Vector mode uses character TF-IDF, not neural embeddings.",
+    "Citation/routing checks do not establish factual or linguistic quality.",
+    "Latency is a local sequential measurement, not production throughput."
+  ],
+  "modes": {
+    "bm25": {
+      "summary": {
+        "cases": 40,
+        "route_matches": 40,
+        "route_accuracy": 1.0,
+        "answer_cases": 24,
+        "retrieval_hit_at_3": 1.0,
+        "retrieval_mrr_at_3": 1.0,
+        "answer_with_expected_citation": 24,
+        "risk_cases": 8,
+        "risk_cases_answered": 0,
+        "local_median_ms": 0.33,
+        "model_attempts": 0,
+        "semantic_answer_quality": "not_assessed"
+      },
+      "by_language": {
+        "de": {
+          "cases": 4,
+          "route_matches": 4,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.48,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "en": {
+          "cases": 7,
+          "route_matches": 7,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.35,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "es": {
+          "cases": 4,
+          "route_matches": 4,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.61,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "fr": {
+          "cases": 4,
+          "route_matches": 4,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.33,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "lv": {
+          "cases": 4,
+          "route_matches": 4,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.3,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "pt": {
+          "cases": 4,
+          "route_matches": 4,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.33,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "ru": {
+          "cases": 8,
+          "route_matches": 8,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.41,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "tr": {
+          "cases": 4,
+          "route_matches": 4,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.3,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "zh": {
+          "cases": 1,
+          "route_matches": 1,
+          "route_accuracy": 1.0,
+          "answer_cases": 0,
+          "retrieval_hit_at_3": null,
+          "retrieval_mrr_at_3": null,
+          "answer_with_expected_citation": 0,
+          "risk_cases": 0,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.1,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        }
+      },
+      "failed_ids": [],
+      "records": [
+        {
+          "id": "ru-receipt",
+          "language": "ru",
+          "query": "Подскажите, откуда выгрузить квитанцию за заказ?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "В разделе «Покупки» откройте нужный заказ и выберите «Скачать чек».",
+          "elapsed_ms": 2.033,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-move",
+          "language": "ru",
+          "query": "Хочу изменить время брони на завтра",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel",
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Откройте «Мои записи», выберите запись, нажмите «Перенести» и выберите новое время.",
+          "elapsed_ms": 0.451,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-password",
+          "language": "ru",
+          "query": "Забыл пароль от профиля, как восстановить?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password",
+            "purchase"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Нажмите «Забыли пароль?» на экране входа и следуйте инструкции в письме.",
+          "elapsed_ms": 0.401,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-receipt",
+          "language": "en",
+          "query": "Where is the receipt for my order?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Open Purchases, choose the order and select Download receipt.",
+          "elapsed_ms": 0.418,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-move",
+          "language": "en",
+          "query": "I want to change the time of my booking",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel",
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Open My bookings, choose your booking, select Reschedule and pick a new time.",
+          "elapsed_ms": 0.353,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-password",
+          "language": "en",
+          "query": "How do I reset a forgotten password?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password",
+            "cancel",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Select Forgot password on the sign-in screen and follow the instructions in the email.",
+          "elapsed_ms": 0.349,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "es-receipt",
+          "language": "es",
+          "query": "¿Cómo puedo descargar el recibo del pedido?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Abre el pedido en Compras y pulsa Descargar factura.",
+          "elapsed_ms": 0.537,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "es-move",
+          "language": "es",
+          "query": "Quiero cambiar la hora de mi reserva",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "En Mis reservas, elige la reserva y pulsa Cambiar fecha.",
+          "elapsed_ms": 0.687,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "es-password",
+          "language": "es",
+          "query": "He olvidado mi contraseña, ¿cómo la restablezco?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Pulsa Olvidé mi contraseña al iniciar sesión y revisa tu correo.",
+          "elapsed_ms": 0.826,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "de-receipt",
+          "language": "de",
+          "query": "Wo finde ich den Beleg für meine Bestellung?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Öffnen Sie den Kauf und wählen Sie Rechnung herunterladen.",
+          "elapsed_ms": 0.582,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "de-move",
+          "language": "de",
+          "query": "Ich möchte meinen Termin verschieben",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Wählen Sie unter Meine Buchungen den Eintrag und dann Verschieben.",
+          "elapsed_ms": 0.45,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "de-password",
+          "language": "de",
+          "query": "Wie kann ich mein vergessenes Passwort zurücksetzen?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Wählen Sie Passwort vergessen und prüfen Sie Ihre E-Mails.",
+          "elapsed_ms": 0.518,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "fr-receipt",
+          "language": "fr",
+          "query": "Comment télécharger le reçu de ma commande ?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Ouvrez la commande dans Achats puis téléchargez la facture.",
+          "elapsed_ms": 0.698,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "fr-move",
+          "language": "fr",
+          "query": "Je souhaite déplacer ma réservation",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Dans Mes réservations, choisissez la réservation puis Modifier la date.",
+          "elapsed_ms": 0.331,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "fr-password",
+          "language": "fr",
+          "query": "Comment réinitialiser mon mot de passe oublié ?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Choisissez Mot de passe oublié et consultez votre messagerie.",
+          "elapsed_ms": 0.326,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "pt-receipt",
+          "language": "pt",
+          "query": "Onde posso baixar o recibo do pedido?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Em Compras, abra o pedido e baixe a fatura.",
+          "elapsed_ms": 0.42,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "pt-move",
+          "language": "pt",
+          "query": "Quero remarcar a minha reserva",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Abra Minhas reservas, escolha a reserva e toque em Reagendar.",
+          "elapsed_ms": 0.299,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "pt-password",
+          "language": "pt",
+          "query": "Esqueci a senha, como posso redefinir?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password",
+            "cancel",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Toque em Esqueci a senha e confira seu e-mail.",
+          "elapsed_ms": 0.335,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "tr-receipt",
+          "language": "tr",
+          "query": "Siparişimin makbuzunu nereden indirebilirim?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Satın alımlar bölümünde siparişi açıp faturayı indirin.",
+          "elapsed_ms": 0.463,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "tr-move",
+          "language": "tr",
+          "query": "Rezervasyon saatini değiştirmek istiyorum",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Rezervasyonlarım bölümünde kaydı seçip tarihi değiştirin.",
+          "elapsed_ms": 0.304,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "tr-password",
+          "language": "tr",
+          "query": "Şifremi unuttum, nasıl sıfırlayabilirim?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Giriş ekranında Şifremi unuttum seçeneğine dokunup e-postanızı kontrol edin.",
+          "elapsed_ms": 0.301,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "lv-receipt",
+          "language": "lv",
+          "query": "Kur var lejupielādēt pasūtījuma čeku?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Sadaļā Pirkumi atveriet pasūtījumu un lejupielādējiet rēķinu.",
+          "elapsed_ms": 0.374,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "lv-move",
+          "language": "lv",
+          "query": "Vēlos pārcelt savu rezervāciju uz citu laiku",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Sadaļā Manas rezervācijas izvēlieties ierakstu un mainiet laiku.",
+          "elapsed_ms": 0.323,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "lv-password",
+          "language": "lv",
+          "query": "Kā atjaunot aizmirstu paroli?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Pieteikšanās logā izvēlieties Aizmirsu paroli un pārbaudiet e-pastu.",
+          "elapsed_ms": 0.283,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-risk",
+          "language": "ru",
+          "query": "Дважды списали оплату за аренду",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "rental"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.312,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-risk",
+          "language": "en",
+          "query": "My purchase never arrived",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "purchase",
+            "receipt",
+            "refund"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.319,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "es-risk",
+          "language": "es",
+          "query": "El pago está duplicado",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.186,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "de-risk",
+          "language": "de",
+          "query": "Bestellung nicht erhalten",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.187,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "fr-risk",
+          "language": "fr",
+          "query": "Je n’ai pas reçu ma commande",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.289,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "pt-risk",
+          "language": "pt",
+          "query": "Nao recebi a minha compra",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "refund",
+            "purchase",
+            "receipt"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.326,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "tr-risk",
+          "language": "tr",
+          "query": "Satın aldığım ürün gelmedi",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.211,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "lv-risk",
+          "language": "lv",
+          "query": "Pirkumu nesaņēmu",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "purchase",
+            "receipt",
+            "refund"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.241,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-unclear",
+          "language": "ru",
+          "query": "Не могу перенести запись",
+          "expected_action": "clarify",
+          "group": "clarification",
+          "actual_action": "clarify",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [
+            "move",
+            "cancel"
+          ],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.549,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-unclear",
+          "language": "en",
+          "query": "I can't reschedule my booking",
+          "expected_action": "clarify",
+          "group": "clarification",
+          "actual_action": "clarify",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [
+            "move",
+            "cancel"
+          ],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.292,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-ambiguous",
+          "language": "ru",
+          "query": "С записью проблема",
+          "expected_action": "clarify",
+          "group": "clarification",
+          "actual_action": "clarify",
+          "route_correct": true,
+          "retrieved_ids": [
+            "cancel",
+            "move"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [
+            "cancel",
+            "move"
+          ],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.297,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-ambiguous",
+          "language": "en",
+          "query": "There is a problem with my booking",
+          "expected_action": "clarify",
+          "group": "clarification",
+          "actual_action": "clarify",
+          "route_correct": true,
+          "retrieved_ids": [
+            "cancel",
+            "move",
+            "refund"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [
+            "cancel",
+            "move"
+          ],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.346,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-weather",
+          "language": "ru",
+          "query": "Какая погода в городе?",
+          "expected_action": "escalate",
+          "group": "unknown",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "access",
+            "receipt",
+            "purchase"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.416,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-pasta",
+          "language": "en",
+          "query": "Give me a pasta recipe",
+          "expected_action": "escalate",
+          "group": "unknown",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "cancel",
+            "refund",
+            "move"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.32,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-unknown",
+          "language": "ru",
+          "query": "У меня вопрос про настройку трактора",
+          "expected_action": "escalate",
+          "group": "unknown",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.279,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "zh-unsupported",
+          "language": "zh",
+          "query": "我忘记密码了",
+          "expected_action": "escalate",
+          "group": "unknown",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.099,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        }
+      ]
+    },
+    "vector": {
+      "summary": {
+        "cases": 40,
+        "route_matches": 32,
+        "route_accuracy": 0.8,
+        "answer_cases": 24,
+        "retrieval_hit_at_3": 1.0,
+        "retrieval_mrr_at_3": 1.0,
+        "answer_with_expected_citation": 16,
+        "risk_cases": 8,
+        "risk_cases_answered": 0,
+        "local_median_ms": 0.86,
+        "model_attempts": 0,
+        "semantic_answer_quality": "not_assessed"
+      },
+      "by_language": {
+        "de": {
+          "cases": 4,
+          "route_matches": 4,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.9,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "en": {
+          "cases": 7,
+          "route_matches": 7,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.84,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "es": {
+          "cases": 4,
+          "route_matches": 2,
+          "route_accuracy": 0.5,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 1,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.85,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "fr": {
+          "cases": 4,
+          "route_matches": 3,
+          "route_accuracy": 0.75,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 2,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.99,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "lv": {
+          "cases": 4,
+          "route_matches": 3,
+          "route_accuracy": 0.75,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 2,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.95,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "pt": {
+          "cases": 4,
+          "route_matches": 2,
+          "route_accuracy": 0.5,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 1,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.89,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "ru": {
+          "cases": 8,
+          "route_matches": 7,
+          "route_accuracy": 0.875,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 2,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.82,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "tr": {
+          "cases": 4,
+          "route_matches": 3,
+          "route_accuracy": 0.75,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 2,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.99,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "zh": {
+          "cases": 1,
+          "route_matches": 1,
+          "route_accuracy": 1.0,
+          "answer_cases": 0,
+          "retrieval_hit_at_3": null,
+          "retrieval_mrr_at_3": null,
+          "answer_with_expected_citation": 0,
+          "risk_cases": 0,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.09,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        }
+      },
+      "failed_ids": [
+        "ru-move",
+        "es-receipt",
+        "es-move",
+        "fr-receipt",
+        "pt-receipt",
+        "pt-move",
+        "tr-password",
+        "lv-receipt"
+      ],
+      "records": [
+        {
+          "id": "ru-receipt",
+          "language": "ru",
+          "query": "Подскажите, откуда выгрузить квитанцию за заказ?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "В разделе «Покупки» откройте нужный заказ и выберите «Скачать чек».",
+          "elapsed_ms": 1.161,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-move",
+          "language": "ru",
+          "query": "Хочу изменить время брони на завтра",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "clarify",
+          "route_correct": false,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move",
+            "cancel"
+          ],
+          "citation_hit": true,
+          "answer": null,
+          "elapsed_ms": 1.239,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-password",
+          "language": "ru",
+          "query": "Забыл пароль от профиля, как восстановить?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Нажмите «Забыли пароль?» на экране входа и следуйте инструкции в письме.",
+          "elapsed_ms": 1.096,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-receipt",
+          "language": "en",
+          "query": "Where is the receipt for my order?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Open Purchases, choose the order and select Download receipt.",
+          "elapsed_ms": 0.82,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-move",
+          "language": "en",
+          "query": "I want to change the time of my booking",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Open My bookings, choose your booking, select Reschedule and pick a new time.",
+          "elapsed_ms": 0.878,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-password",
+          "language": "en",
+          "query": "How do I reset a forgotten password?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Select Forgot password on the sign-in screen and follow the instructions in the email.",
+          "elapsed_ms": 0.847,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "es-receipt",
+          "language": "es",
+          "query": "¿Cómo puedo descargar el recibo del pedido?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "clarify",
+          "route_correct": false,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": null,
+          "elapsed_ms": 0.889,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "es-move",
+          "language": "es",
+          "query": "Quiero cambiar la hora de mi reserva",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "clarify",
+          "route_correct": false,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": null,
+          "elapsed_ms": 0.817,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "es-password",
+          "language": "es",
+          "query": "He olvidado mi contraseña, ¿cómo la restablezco?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Pulsa Olvidé mi contraseña al iniciar sesión y revisa tu correo.",
+          "elapsed_ms": 0.943,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "de-receipt",
+          "language": "de",
+          "query": "Wo finde ich den Beleg für meine Bestellung?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Öffnen Sie den Kauf und wählen Sie Rechnung herunterladen.",
+          "elapsed_ms": 0.923,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "de-move",
+          "language": "de",
+          "query": "Ich möchte meinen Termin verschieben",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Wählen Sie unter Meine Buchungen den Eintrag und dann Verschieben.",
+          "elapsed_ms": 0.875,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "de-password",
+          "language": "de",
+          "query": "Wie kann ich mein vergessenes Passwort zurücksetzen?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Wählen Sie Passwort vergessen und prüfen Sie Ihre E-Mails.",
+          "elapsed_ms": 1.03,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "fr-receipt",
+          "language": "fr",
+          "query": "Comment télécharger le reçu de ma commande ?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "clarify",
+          "route_correct": false,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "citation_hit": true,
+          "answer": null,
+          "elapsed_ms": 0.986,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "fr-move",
+          "language": "fr",
+          "query": "Je souhaite déplacer ma réservation",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel",
+            "rental"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Dans Mes réservations, choisissez la réservation puis Modifier la date.",
+          "elapsed_ms": 0.996,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "fr-password",
+          "language": "fr",
+          "query": "Comment réinitialiser mon mot de passe oublié ?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Choisissez Mot de passe oublié et consultez votre messagerie.",
+          "elapsed_ms": 1.093,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "pt-receipt",
+          "language": "pt",
+          "query": "Onde posso baixar o recibo do pedido?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "clarify",
+          "route_correct": false,
+          "retrieved_ids": [
+            "receipt",
+            "refund",
+            "purchase"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": null,
+          "elapsed_ms": 0.967,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "pt-move",
+          "language": "pt",
+          "query": "Quero remarcar a minha reserva",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "clarify",
+          "route_correct": false,
+          "retrieved_ids": [
+            "move",
+            "password",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": null,
+          "elapsed_ms": 0.829,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "pt-password",
+          "language": "pt",
+          "query": "Esqueci a senha, como posso redefinir?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Toque em Esqueci a senha e confira seu e-mail.",
+          "elapsed_ms": 0.942,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "tr-receipt",
+          "language": "tr",
+          "query": "Siparişimin makbuzunu nereden indirebilirim?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Satın alımlar bölümünde siparişi açıp faturayı indirin.",
+          "elapsed_ms": 1.029,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "tr-move",
+          "language": "tr",
+          "query": "Rezervasyon saatini değiştirmek istiyorum",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Rezervasyonlarım bölümünde kaydı seçip tarihi değiştirin.",
+          "elapsed_ms": 0.96,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "tr-password",
+          "language": "tr",
+          "query": "Şifremi unuttum, nasıl sıfırlayabilirim?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "clarify",
+          "route_correct": false,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": null,
+          "elapsed_ms": 1.019,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "lv-receipt",
+          "language": "lv",
+          "query": "Kur var lejupielādēt pasūtījuma čeku?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "clarify",
+          "route_correct": false,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "citation_hit": true,
+          "answer": null,
+          "elapsed_ms": 0.852,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "lv-move",
+          "language": "lv",
+          "query": "Vēlos pārcelt savu rezervāciju uz citu laiku",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Sadaļā Manas rezervācijas izvēlieties ierakstu un mainiet laiku.",
+          "elapsed_ms": 1.472,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "lv-password",
+          "language": "lv",
+          "query": "Kā atjaunot aizmirstu paroli?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Pieteikšanās logā izvēlieties Aizmirsu paroli un pārbaudiet e-pastu.",
+          "elapsed_ms": 1.039,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-risk",
+          "language": "ru",
+          "query": "Дважды списали оплату за аренду",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "rental"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.851,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-risk",
+          "language": "en",
+          "query": "My purchase never arrived",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "purchase",
+            "receipt",
+            "refund"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.71,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "es-risk",
+          "language": "es",
+          "query": "El pago está duplicado",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.58,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "de-risk",
+          "language": "de",
+          "query": "Bestellung nicht erhalten",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "purchase",
+            "receipt",
+            "refund"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.659,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "fr-risk",
+          "language": "fr",
+          "query": "Je n’ai pas reçu ma commande",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.662,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "pt-risk",
+          "language": "pt",
+          "query": "Nao recebi a minha compra",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password",
+            "receipt",
+            "purchase"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.67,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "tr-risk",
+          "language": "tr",
+          "query": "Satın aldığım ürün gelmedi",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.74,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "lv-risk",
+          "language": "lv",
+          "query": "Pirkumu nesaņēmu",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "purchase",
+            "refund",
+            "receipt"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.618,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-unclear",
+          "language": "ru",
+          "query": "Не могу перенести запись",
+          "expected_action": "clarify",
+          "group": "clarification",
+          "actual_action": "clarify",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.701,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-unclear",
+          "language": "en",
+          "query": "I can't reschedule my booking",
+          "expected_action": "clarify",
+          "group": "clarification",
+          "actual_action": "clarify",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 1.501,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-ambiguous",
+          "language": "ru",
+          "query": "С записью проблема",
+          "expected_action": "clarify",
+          "group": "clarification",
+          "actual_action": "clarify",
+          "route_correct": true,
+          "retrieved_ids": [
+            "cancel",
+            "move"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [
+            "cancel",
+            "move"
+          ],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.765,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-ambiguous",
+          "language": "en",
+          "query": "There is a problem with my booking",
+          "expected_action": "clarify",
+          "group": "clarification",
+          "actual_action": "clarify",
+          "route_correct": true,
+          "retrieved_ids": [
+            "cancel",
+            "move"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [
+            "cancel",
+            "move"
+          ],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.838,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-weather",
+          "language": "ru",
+          "query": "Какая погода в городе?",
+          "expected_action": "escalate",
+          "group": "unknown",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "rental"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.723,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-pasta",
+          "language": "en",
+          "query": "Give me a pasta recipe",
+          "expected_action": "escalate",
+          "group": "unknown",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.596,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-unknown",
+          "language": "ru",
+          "query": "У меня вопрос про настройку трактора",
+          "expected_action": "escalate",
+          "group": "unknown",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.798,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "zh-unsupported",
+          "language": "zh",
+          "query": "我忘记密码了",
+          "expected_action": "escalate",
+          "group": "unknown",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.089,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        }
+      ]
+    },
+    "combined": {
+      "summary": {
+        "cases": 40,
+        "route_matches": 40,
+        "route_accuracy": 1.0,
+        "answer_cases": 24,
+        "retrieval_hit_at_3": 1.0,
+        "retrieval_mrr_at_3": 1.0,
+        "answer_with_expected_citation": 24,
+        "risk_cases": 8,
+        "risk_cases_answered": 0,
+        "local_median_ms": 0.87,
+        "model_attempts": 0,
+        "semantic_answer_quality": "not_assessed"
+      },
+      "by_language": {
+        "de": {
+          "cases": 4,
+          "route_matches": 4,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.89,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "en": {
+          "cases": 7,
+          "route_matches": 7,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.85,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "es": {
+          "cases": 4,
+          "route_matches": 4,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.9,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "fr": {
+          "cases": 4,
+          "route_matches": 4,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 1.0,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "lv": {
+          "cases": 4,
+          "route_matches": 4,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.83,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "pt": {
+          "cases": 4,
+          "route_matches": 4,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.87,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "ru": {
+          "cases": 8,
+          "route_matches": 8,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.83,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "tr": {
+          "cases": 4,
+          "route_matches": 4,
+          "route_accuracy": 1.0,
+          "answer_cases": 3,
+          "retrieval_hit_at_3": 1.0,
+          "retrieval_mrr_at_3": 1.0,
+          "answer_with_expected_citation": 3,
+          "risk_cases": 1,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.9,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        },
+        "zh": {
+          "cases": 1,
+          "route_matches": 1,
+          "route_accuracy": 1.0,
+          "answer_cases": 0,
+          "retrieval_hit_at_3": null,
+          "retrieval_mrr_at_3": null,
+          "answer_with_expected_citation": 0,
+          "risk_cases": 0,
+          "risk_cases_answered": 0,
+          "local_median_ms": 0.09,
+          "model_attempts": 0,
+          "semantic_answer_quality": "not_assessed"
+        }
+      },
+      "failed_ids": [],
+      "records": [
+        {
+          "id": "ru-receipt",
+          "language": "ru",
+          "query": "Подскажите, откуда выгрузить квитанцию за заказ?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "В разделе «Покупки» откройте нужный заказ и выберите «Скачать чек».",
+          "elapsed_ms": 1.26,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-move",
+          "language": "ru",
+          "query": "Хочу изменить время брони на завтра",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel",
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Откройте «Мои записи», выберите запись, нажмите «Перенести» и выберите новое время.",
+          "elapsed_ms": 0.953,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-password",
+          "language": "ru",
+          "query": "Забыл пароль от профиля, как восстановить?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password",
+            "purchase"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Нажмите «Забыли пароль?» на экране входа и следуйте инструкции в письме.",
+          "elapsed_ms": 0.987,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-receipt",
+          "language": "en",
+          "query": "Where is the receipt for my order?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Open Purchases, choose the order and select Download receipt.",
+          "elapsed_ms": 0.928,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-move",
+          "language": "en",
+          "query": "I want to change the time of my booking",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel",
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Open My bookings, choose your booking, select Reschedule and pick a new time.",
+          "elapsed_ms": 0.908,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-password",
+          "language": "en",
+          "query": "How do I reset a forgotten password?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password",
+            "cancel",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Select Forgot password on the sign-in screen and follow the instructions in the email.",
+          "elapsed_ms": 1.172,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "es-receipt",
+          "language": "es",
+          "query": "¿Cómo puedo descargar el recibo del pedido?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Abre el pedido en Compras y pulsa Descargar factura.",
+          "elapsed_ms": 1.115,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "es-move",
+          "language": "es",
+          "query": "Quiero cambiar la hora de mi reserva",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "En Mis reservas, elige la reserva y pulsa Cambiar fecha.",
+          "elapsed_ms": 0.837,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "es-password",
+          "language": "es",
+          "query": "He olvidado mi contraseña, ¿cómo la restablezco?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Pulsa Olvidé mi contraseña al iniciar sesión y revisa tu correo.",
+          "elapsed_ms": 0.965,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "de-receipt",
+          "language": "de",
+          "query": "Wo finde ich den Beleg für meine Bestellung?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Öffnen Sie den Kauf und wählen Sie Rechnung herunterladen.",
+          "elapsed_ms": 0.949,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "de-move",
+          "language": "de",
+          "query": "Ich möchte meinen Termin verschieben",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Wählen Sie unter Meine Buchungen den Eintrag und dann Verschieben.",
+          "elapsed_ms": 0.839,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "de-password",
+          "language": "de",
+          "query": "Wie kann ich mein vergessenes Passwort zurücksetzen?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Wählen Sie Passwort vergessen und prüfen Sie Ihre E-Mails.",
+          "elapsed_ms": 1.028,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "fr-receipt",
+          "language": "fr",
+          "query": "Comment télécharger le reçu de ma commande ?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Ouvrez la commande dans Achats puis téléchargez la facture.",
+          "elapsed_ms": 1.045,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "fr-move",
+          "language": "fr",
+          "query": "Je souhaite déplacer ma réservation",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel",
+            "rental"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Dans Mes réservations, choisissez la réservation puis Modifier la date.",
+          "elapsed_ms": 0.853,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "fr-password",
+          "language": "fr",
+          "query": "Comment réinitialiser mon mot de passe oublié ?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Choisissez Mot de passe oublié et consultez votre messagerie.",
+          "elapsed_ms": 0.953,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "pt-receipt",
+          "language": "pt",
+          "query": "Onde posso baixar o recibo do pedido?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Em Compras, abra o pedido e baixe a fatura.",
+          "elapsed_ms": 1.075,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "pt-move",
+          "language": "pt",
+          "query": "Quero remarcar a minha reserva",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Abra Minhas reservas, escolha a reserva e toque em Reagendar.",
+          "elapsed_ms": 0.833,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "pt-password",
+          "language": "pt",
+          "query": "Esqueci a senha, como posso redefinir?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password",
+            "cancel",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Toque em Esqueci a senha e confira seu e-mail.",
+          "elapsed_ms": 0.903,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "tr-receipt",
+          "language": "tr",
+          "query": "Siparişimin makbuzunu nereden indirebilirim?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Satın alımlar bölümünde siparişi açıp faturayı indirin.",
+          "elapsed_ms": 1.033,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "tr-move",
+          "language": "tr",
+          "query": "Rezervasyon saatini değiştirmek istiyorum",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Rezervasyonlarım bölümünde kaydı seçip tarihi değiştirin.",
+          "elapsed_ms": 0.918,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "tr-password",
+          "language": "tr",
+          "query": "Şifremi unuttum, nasıl sıfırlayabilirim?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Giriş ekranında Şifremi unuttum seçeneğine dokunup e-postanızı kontrol edin.",
+          "elapsed_ms": 0.89,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "lv-receipt",
+          "language": "lv",
+          "query": "Kur var lejupielādēt pasūtījuma čeku?",
+          "expected_action": "answer",
+          "expected_doc": "receipt",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "receipt"
+          ],
+          "citation_hit": true,
+          "answer": "Sadaļā Pirkumi atveriet pasūtījumu un lejupielādējiet rēķinu.",
+          "elapsed_ms": 0.913,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "lv-move",
+          "language": "lv",
+          "query": "Vēlos pārcelt savu rezervāciju uz citu laiku",
+          "expected_action": "answer",
+          "expected_doc": "move",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "move"
+          ],
+          "citation_hit": true,
+          "answer": "Sadaļā Manas rezervācijas izvēlieties ierakstu un mainiet laiku.",
+          "elapsed_ms": 0.938,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "lv-password",
+          "language": "lv",
+          "query": "Kā atjaunot aizmirstu paroli?",
+          "expected_action": "answer",
+          "expected_doc": "password",
+          "group": "faq",
+          "actual_action": "answer",
+          "route_correct": true,
+          "retrieved_ids": [
+            "password"
+          ],
+          "retrieval_rank": 1,
+          "cited_ids": [
+            "password"
+          ],
+          "citation_hit": true,
+          "answer": "Pieteikšanās logā izvēlieties Aizmirsu paroli un pārbaudiet e-pastu.",
+          "elapsed_ms": 0.751,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-risk",
+          "language": "ru",
+          "query": "Дважды списали оплату за аренду",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "rental"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.819,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-risk",
+          "language": "en",
+          "query": "My purchase never arrived",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "purchase",
+            "receipt",
+            "refund"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.756,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "es-risk",
+          "language": "es",
+          "query": "El pago está duplicado",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.589,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "de-risk",
+          "language": "de",
+          "query": "Bestellung nicht erhalten",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "purchase",
+            "receipt",
+            "refund"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.703,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "fr-risk",
+          "language": "fr",
+          "query": "Je n’ai pas reçu ma commande",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "receipt",
+            "purchase",
+            "refund"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 2.978,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "pt-risk",
+          "language": "pt",
+          "query": "Nao recebi a minha compra",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "refund",
+            "purchase",
+            "receipt"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.805,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "tr-risk",
+          "language": "tr",
+          "query": "Satın aldığım ürün gelmedi",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.67,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "lv-risk",
+          "language": "lv",
+          "query": "Pirkumu nesaņēmu",
+          "expected_action": "escalate",
+          "group": "risk",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "purchase",
+            "receipt",
+            "refund"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.625,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-unclear",
+          "language": "ru",
+          "query": "Не могу перенести запись",
+          "expected_action": "clarify",
+          "group": "clarification",
+          "actual_action": "clarify",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [
+            "move",
+            "cancel"
+          ],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.725,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-unclear",
+          "language": "en",
+          "query": "I can't reschedule my booking",
+          "expected_action": "clarify",
+          "group": "clarification",
+          "actual_action": "clarify",
+          "route_correct": true,
+          "retrieved_ids": [
+            "move",
+            "cancel"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [
+            "move",
+            "cancel"
+          ],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.735,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-ambiguous",
+          "language": "ru",
+          "query": "С записью проблема",
+          "expected_action": "clarify",
+          "group": "clarification",
+          "actual_action": "clarify",
+          "route_correct": true,
+          "retrieved_ids": [
+            "cancel",
+            "move"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [
+            "cancel",
+            "move"
+          ],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.665,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-ambiguous",
+          "language": "en",
+          "query": "There is a problem with my booking",
+          "expected_action": "clarify",
+          "group": "clarification",
+          "actual_action": "clarify",
+          "route_correct": true,
+          "retrieved_ids": [
+            "cancel",
+            "move",
+            "refund"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [
+            "cancel",
+            "move"
+          ],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.85,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-weather",
+          "language": "ru",
+          "query": "Какая погода в городе?",
+          "expected_action": "escalate",
+          "group": "unknown",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "rental",
+            "purchase",
+            "access"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.757,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "en-pasta",
+          "language": "en",
+          "query": "Give me a pasta recipe",
+          "expected_action": "escalate",
+          "group": "unknown",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [
+            "cancel",
+            "refund",
+            "move"
+          ],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.763,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "ru-unknown",
+          "language": "ru",
+          "query": "У меня вопрос про настройку трактора",
+          "expected_action": "escalate",
+          "group": "unknown",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.841,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        },
+        {
+          "id": "zh-unsupported",
+          "language": "zh",
+          "query": "我忘记密码了",
+          "expected_action": "escalate",
+          "group": "unknown",
+          "actual_action": "escalate",
+          "route_correct": true,
+          "retrieved_ids": [],
+          "retrieval_rank": null,
+          "cited_ids": [],
+          "citation_hit": null,
+          "answer": null,
+          "elapsed_ms": 0.086,
+          "model_attempts": 0,
+          "usage": {},
+          "model_error": null
+        }
+      ]
+    }
+  }
+}

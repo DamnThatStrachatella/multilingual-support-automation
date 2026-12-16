@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "stages": [
+    {
+      "name": "quality",
+      "command": [
+        "python",
+        "-m",
+        "ruff",
+        "check",
+        "."
+      ]
+    },
+    {
+      "name": "tests",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "tests",
+        "-t",
+        ".",
+        "-v"
+      ]
+    },
+    {
+      "name": "security",
+      "command": [
+        "python",
+        "-m",
+        "bandit",
+        "-q",
+        "-r",
+        "support_agent"
+      ]
+    },
+    {
+      "name": "adversarial",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "eval.mutation"
+      ]
+    },
+    {
+      "name": "load",
+      "command": [
+        "python",
+        "-B",
+        "-X",
+        "utf8",
+        "-m",
+        "eval.load"
+      ]
+    }
+  ]
+}

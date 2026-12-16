@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="demo-token" content="__DEMO_TOKEN__">
+<title>Support Lab · From question to resolution</title>
+<link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head>
+<body>
+<header><a class="brand" href="/" aria-label="Support Lab home"><span class="brand-icon">S/</span> SUPPORT LAB</a><div class="head-tags"><span class="dot-badge">Synthetic data only</span><span class="mode" id="mode">Checking mode…</span></div></header>
+<main>
+<section class="intro"><p class="eyebrow">AI ENGINEERING / INTERACTIVE DEMO</p><h1>Understand first.<br><span>Then act.</span></h1><p class="lead">Find the source, choose the next step, and keep sensitive decisions under human control.</p></section>
+<section class="workspace" aria-label="Demo dashboard">
+<aside class="scenarios"><p class="eyebrow">01 / TRY THREE SCENARIOS</p><h2>What happened?</h2>
+<button class="scenario selected" data-scenario="faq"><span class="scenario-number">01</span><span><strong>Find an answer</strong><small>Knowledge lookup with a cited source</small></span><span>↗</span></button>
+<button class="scenario" data-scenario="clarify"><span class="scenario-number">02</span><span><strong>Clarify the issue</strong><small>Follow-up → context-aware answer</small></span><span>↗</span></button>
+<button class="scenario" data-scenario="refund"><span class="scenario-number">03</span><span><strong>Resolve a payment issue</strong><small>Handoff → review → approval</small></span><span>↗</span></button>
+<div class="scenario-note" id="scenario-note"></div>
+<div class="boundaries"><span class="eyebrow">AUTONOMY BOUNDARY</span><p>A model can phrase an answer.<br>It cannot approve a refund.</p></div>
+</aside>
+<section class="chat-panel"><div class="panel-heading"><div><p class="eyebrow">02 / CUSTOMER VIEW</p><h2>Support conversation</h2></div><button class="quiet" id="new-chat">New conversation</button></div>
+<div class="messages" id="messages" role="log" aria-live="polite"><div class="empty-state"><span class="empty-icon">↳</span><h3>One question. The complete workflow.</h3><p>Choose a scenario and send a message.<br>Inspect sources and processing steps on the right.</p></div></div>
+<div id="followup" class="followup" hidden><button class="quiet" id="followup-button">Follow up: “I cannot find the button”</button></div>
+<form id="message-form"><label for="message">Customer message</label><textarea id="message" rows="2" maxlength="2000" required>Where can I download the receipt?</textarea><div class="composer-footer"><label class="language-label" for="language">Language <select id="language"><option value="en">English</option><option value="">Auto</option><option value="ru">Russian</option><option value="es">Español</option><option value="de">Deutsch</option><option value="fr">Français</option><option value="pt">Português</option><option value="tr">Türkçe</option><option value="lv">Latviešu</option></select></label><button class="primary" id="send" type="submit">Send <span>↗</span></button></div></form>
+<div class="error" id="error" role="alert" hidden></div></section>
+<aside class="inspector"><div class="panel-heading"><div><p class="eyebrow">03 / SYSTEM VIEW</p><h2>Inspect the decision</h2></div><span class="live-dot"></span></div>
+<div class="decision" id="decision"><span class="status-pill neutral" id="decision-label">Waiting for a message</span><p id="decision-copy">Inspect what the system decided and the evidence it used.</p></div>
+<div class="trace" id="trace"></div>
+<div class="sources-heading"><h3>Sources</h3><span id="source-count">0</span></div><div id="sources"><p class="muted">No search yet.</p></div>
+<section class="operation-card" id="operation-card" hidden><p class="eyebrow">SIMULATED ADMIN</p><h3>Actions require review</h3><p>Action inputs and risk checks use server-side demo fixtures, not model output.</p><label for="operation">Second-line operation</label><select id="operation"><option value="refund">Refund</option><option value="purchase">Purchase fulfillment</option><option value="rent">Rental fulfillment</option><option value="restriction_review">Restriction review</option></select><button class="secondary" id="prepare">Assign and review</button><p class="operation-state" id="operation-state"></p><button class="primary" id="confirm" hidden>Approve simulated refund</button><p class="fine">No real payments, fulfillment, or account changes.</p></section>
+<details class="raw"><summary>Processing events</summary><pre id="raw">No events yet</pre></details>
+</aside>
+</section>
+<section class="bottom-bar"><div><span class="metric" id="elapsed">—</span><span class="metric-label">ms · current local request</span></div><div><span class="metric" id="calls">0</span><span class="metric-label" id="calls-label">model calls</span></div><div><span class="metric" id="effects">0</span><span class="metric-label">simulated effects</span></div><p>Local demo timing, not a production benchmark.<br>Offline mode makes no LLM calls.</p></section>
+<footer><strong>EXPLICIT DECISIONS. VISIBLE STATE.</strong><p>Retrieval → policy → answer / clarify / handoff → approved action.<br>Synthetic scenarios. Simulated operations.</p></footer>
+</main>
+</body></html>

@@ -1,0 +1,29 @@
+{
+  "commands": [
+    [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "unittest",
+      "discover",
+      "-s",
+      "tests",
+      "-t",
+      ".",
+      "-v"
+    ],
+    [
+      "python",
+      "-B",
+      "-X",
+      "utf8",
+      "-m",
+      "eval.benchmark",
+      "--check-risk"
+    ]
+  ],
+  "timeout_seconds": 120
+}
+
