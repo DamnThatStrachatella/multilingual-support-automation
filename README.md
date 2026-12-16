@@ -53,20 +53,68 @@ This uses the actual journal and operation workflow, checks unsafe/missing risk 
 
 ## Architecture
 
+These diagrams describe the **current executable reference**, not every component of the historical system shown in the animation. All second-line effects are local simulations.
+
+### 1. Intake, retrieval, cache and response
+
 ~~~mermaid
-flowchart LR
-    A[Incoming event] --> B[Event journal]
-    B --> C[Conversation context]
-    C --> K[Classify topic and review flags]
-    K --> D[Retrieve and rerank]
-    D --> E{Routing policy}
-    E --> L{Eligible exact FAQ cache}
-    L --> F[Cited answer or grounded extract]
-    E --> G[Clarification]
-    E --> H[Human handoff]
-    H --> I[Verified action inputs]
-    I --> J[Approval and simulated execution]
+flowchart TD
+    Incoming["Incoming event"] --> Journal{"Event ID and payload digest"}
+    Journal -->|Matching saved event| Replay["Return saved response; no new processing"]
+    Journal -->|Reused ID with different payload| Conflict["Reject conflicting event"]
+    Journal -->|New event| Context["Load conversation context and language"]
+    Context --> Classify{"Topic classification and review flags"}
+    Classify -->|Review required| Handoff["Queue human handoff"]
+    Classify -->|Continue| Retrieval["Hybrid retrieval and heuristic reranking"]
+    Retrieval --> Policy{"Answer, clarify or review?"}
+    Policy -->|Clarify| Followup["Ask a follow-up question"]
+    Policy -->|Review| Handoff
+    Policy -->|Answer permitted| Cache{"Eligible exact FAQ and cache lookup"}
+    Cache -->|Hit| Answer["Return answer with source IDs"]
+    Cache -->|Miss or bypass| Generate["Grounded extract or optional bounded LLM"]
+    Generate --> Valid{"Non-empty answer?"}
+    Valid -->|No| Handoff
+    Valid -->|Yes| Store["Cache only eligible exact-source extracts"]
+    Store --> Answer
+    Followup --> Persist["Commit dialog state and event response"]
+    Answer --> Persist
+    Handoff --> Persist
+    Persist -.->|Follow-up arrives as a new event| Incoming
 ~~~
+
+Fresh retrieval and routing run **before** FAQ cache lookup. Cache eligibility binds trusted scope, language, policy/knowledge versions and evidence; TTL and capacity are bounded. Sensitive, unknown and generated-model answers do not enter this cache. [Detailed cache path and source mapping](docs/WORKFLOW-MAP.md).
+
+### 2. Assigned second-line operations
+
+The handoff queues a ticket; it does not itself authorize a business action. A trusted back-office simulator supplies the customer, reference, operation and risk result after assignment.
+
+~~~mermaid
+flowchart TD
+    Ticket["Queued ticket"] --> Assigned["Operator assigns the ticket"]
+    Assigned --> Inputs["Trusted customer, reference, operation and risk result"]
+    Inputs --> Type{"Operation"}
+    Type -->|Account restriction| Review["Record review or missing check; never unblock"]
+    Type -->|Purchase, rental or refund| Risk{"risk_clear is exactly True?"}
+    Risk -->|No or missing| Manual["Manual review; no effect"]
+    Risk -->|Yes| Choice{"Requested operation"}
+    Choice -->|Purchase| Purchase["Simulated purchased-item delivery"]
+    Choice -->|Rental| Rental["Simulated rental-item delivery"]
+    Choice -->|Refund| Await["Wait for separate human confirmation"]
+    Await --> Match{"Stored refund, customer, reference and status match?"}
+    Match -->|No| Reject["Reject confirmation"]
+    Match -->|Already processed| Replayed["Return already_processed; no second effect"]
+    Match -->|Eligible| Refund["Simulated refund"]
+    Purchase --> Commit["Commit task status and effect atomically in SQLite"]
+    Rental --> Commit
+    Refund --> Commit
+    Commit -.-> Verification["Tour and tests inspect stored effects and replay after restart"]
+~~~
+
+The final dotted edge is **verification by the runnable tour and regression tests**, not an unimplemented remote verification service. Event-response replay and refund-confirmation replay are separate persisted paths. [Implementation and behavioral evidence](docs/WORKFLOW-MAP.md).
+
+### Inspection and assessment
+
+Structured observer events expose classification, retrieval, policy, cache and decisions. Synthetic retrieval benchmarks and separately labeled answer reviews assess selected behavior; this reference does **not** run historical Ragas monitoring, drift alerts, a trained spam/topic model, REIC, vLLM or a real admin API. [Historical versus runnable coverage](docs/CASE-MAP.md).
 
 | Component | Entry point |
 | --- | --- |

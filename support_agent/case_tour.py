@@ -127,7 +127,10 @@ def run_tour():
                 risk_checks=risk_checks,
                 total_simulated_effects=effects,
                 pipeline_events=sorted({item["event"] for item in observer.events}),
-                boundary="Synthetic local operations only; no classifier model, answer cache or live admin API.",
+                boundary=(
+                    "Synthetic local operations only; rule-based classifier and exact FAQ cache; "
+                    "no trained classifier or live admin API."
+                ),
             )
         finally:
             bot.close()

@@ -17,6 +17,10 @@ class CaseTourTests(unittest.TestCase):
         self.assertEqual(self.result["conversation"]["followup"], "answer")
         self.assertIn("move", self.result["conversation"]["sources"])
 
+    def test_scope_description_matches_current_reference(self):
+        self.assertIn("rule-based classifier and exact FAQ cache", self.result["boundary"])
+        self.assertIn("no trained classifier or live admin API", self.result["boundary"])
+
     def test_unknown_request_is_handed_off(self):
         self.assertEqual(self.result["unsupported"], "escalate")
 
